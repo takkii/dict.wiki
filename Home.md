@@ -1,5 +1,3 @@
-Welcome to the ruby-dictionary3 wiki!
-
 # Welcome to the ruby-dictionary3 wiki!
 
 issuesでメソッドの追加を依頼するには、
