@@ -39,17 +39,17 @@ deopleteの参考サイト
 
 [deoplete.txt](https://github.com/Shougo/deoplete.nvim/blob/master/doc/deoplete.txt)
 
-```ruby
-※ tanrakuとtanraku_logが補完リストにあります。
-
-gem install tanraku
+```markdown
+# zinbeijettプロジェクト内にtanrakuがあります。
 
 require 'tanraku'
 ```
 
+※ tanrakuとtanraku_logが補完リストにあります。
+
 ruby_method.txt
 
-> 秀丸、MIFES、EmeditorなどのWindowsテキストエディタで補完辞書として指定できます。
+> 秀丸、MIFES、Emeditor、NeovimなどWindowsテキストエディタで入力補完辞書として指定できます。
 
 Vimを起動して、インストールまたは更新します。
 
