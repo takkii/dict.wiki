@@ -1,0 +1,3 @@
+```markdown
+Copyright © 2025 Takayuki Kamiyama
+```
