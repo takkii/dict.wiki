@@ -73,11 +73,11 @@ Vim8 + neocomplete
 
 Vim8 + neocomplete
 
-![ネオコンで辞書候補](https://github.com/takkii/ruby-dict/blob/master/images/movie.gif)
+![ネオコンで辞書候補](https://github.com/takkii/ruby-dict/blob/main/images/movie.gif)
 
 neovim + deoplete
 
-![deopleteで辞書候補](https://github.com/takkii/ruby-dict/blob/master/images/movie_deo.gif)
+![deopleteで辞書候補](https://github.com/takkii/ruby-dict/blob/main/images/movie_deo.gif)
 
 Emacs + auto-complete
 
@@ -91,7 +91,7 @@ Emacs + auto-complete
 (setq ac-use-menu-map t)
 ```
 
-![auto-completeで入力補完辞書](https://github.com/takkii/ruby-dict/blob/master/images/auto-complete.gif)
+![auto-completeで入力補完辞書](https://github.com/takkii/ruby-dict/blob/main/images/auto-complete.gif)
 
 [ company-dict ]
 
