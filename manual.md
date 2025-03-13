@@ -95,7 +95,7 @@ Emacs + auto-complete
 
 [ company-dict ]
 
-```markdown
+```lisp
 ;;(require 'company-dict)
 ;; Where to look for dictionary files. Default is ~/.emacs.d/dict
 ;;(setq company-dict-dir (concat user-emacs-directory "dict/ruby-dict/autoload/source/emacs/"))
