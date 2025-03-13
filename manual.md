@@ -14,7 +14,7 @@ call dein#add('takkii/ruby-dict')
 
 let g:neocomplete#force_omni_input_patterns.ruby = '[^. *\t]\.\w*\|\h\w*::'
 let g:neocomplete#sources#dictionary#dictionaries = {
- \   'ruby': $HOME . '/.vim/repos/github.com/takkii/ruby-dict/autoload/standard/source/ruby_method_neocomplete',
+ \   'ruby': $HOME . '/.vim/repos/github.com/takkii/ruby-dict/autoload/source/standard/ruby_method_neocomplete',
  \ }
 
 ```
