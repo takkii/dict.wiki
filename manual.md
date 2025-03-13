@@ -14,7 +14,7 @@ call dein#add('takkii/ruby-dict')
 
 let g:neocomplete#force_omni_input_patterns.ruby = '[^. *\t]\.\w*\|\h\w*::'
 let g:neocomplete#sources#dictionary#dictionaries = {
- \   'ruby': $HOME . '/.vim/repos/github.com/takkii/ruby-dict/autoload/source/ruby_method_neocomplete',
+ \   'ruby': $HOME . '/.vim/repos/github.com/takkii/ruby-dict/autoload/standard/source/ruby_method_neocomplete',
  \ }
 
 ```
@@ -29,7 +29,7 @@ init.vim
 
 call dein#add('takkii/ruby-dict')
 
-setlocal dictionary+=~/.config/nvim/repos/github.com/takkii/ruby-dict/autoload/source/ruby_method_deoplete
+setlocal dictionary+=~/.config/nvim/repos/github.com/takkii/ruby-dict/autoload/source/standard/ruby_method_deoplete
 call deoplete#custom#source(
  \ 'dictionary', 'ruby', ['[^. *\t]\.\w*\|\h\w*::'])
 
@@ -47,7 +47,7 @@ require 'tanraku'
 
 ※ tanrakuとtanraku_logが補完リストにあります。
 
-ruby_method.txt
+neovim/ruby_method.txt
 
 > 秀丸、MIFES、Emeditor、NeovimなどWindowsテキストエディタで入力補完辞書として指定できます。
 
@@ -86,7 +86,7 @@ Emacs + auto-complete
 ```lisp
 (require 'auto-complete-config)
 ;; PATH : ruby-dict フォルダ設置場所指定
-(add-to-list 'ac-dictionary-directories "~/ruby-dict/autoload/source/")
+(add-to-list 'ac-dictionary-directories "~/ruby-dict/autoload/source/emacs/")
 (ac-config-default)
 (setq ac-use-menu-map t)
 ```
@@ -98,7 +98,7 @@ Emacs + auto-complete
 ```markdown
 ;;(require 'company-dict)
 ;; Where to look for dictionary files. Default is ~/.emacs.d/dict
-;;(setq company-dict-dir (concat user-emacs-directory "dict/ruby-dict/autoload/source/"))
+;;(setq company-dict-dir (concat user-emacs-directory "dict/ruby-dict/autoload/source/emacs/"))
 ;; Optional: if you want it available everywhere
 ;;(add-to-list 'company-backends 'company-dict)
 
