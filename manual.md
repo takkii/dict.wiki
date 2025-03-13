@@ -67,7 +67,7 @@ neocomplete + deopleteでは[D]と表示されます。
 
 Vim8 + neocomplete
 
-![ネオコンで辞書候補](https://github.com/takkii/ruby-dict/blob/master/images/image.gif)
+![ネオコンで辞書候補](https://github.com/takkii/ruby-dict/blob/main/images/image.gif)
 
 「入力補完動画」
 
