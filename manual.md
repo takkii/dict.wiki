@@ -14,7 +14,7 @@ call dein#add('takkii/ruby-dict')
 
 let g:neocomplete#force_omni_input_patterns.ruby = '[^. *\t]\.\w*\|\h\w*::'
 let g:neocomplete#sources#dictionary#dictionaries = {
- \   'ruby': $HOME . '/.vim/repos/github.com/takkii/ruby-dict/autoload/source/standard/ruby_method_neocomplete',
+ \   'ruby': $HOME . '/.vim/repos/github.com/takkii/dict/load/ruby/standard/ruby_method_neocomplete',
  \ }
 
 ```
@@ -29,7 +29,7 @@ init.vim
 
 call dein#add('takkii/ruby-dict')
 
-setlocal dictionary+=~/.config/nvim/repos/github.com/takkii/ruby-dict/autoload/source/standard/ruby_method_deoplete
+setlocal dictionary+=~/.config/nvim/repos/github.com/takkii/dict/load/ruby/standard/ruby_method_deoplete
 call deoplete#custom#source(
  \ 'dictionary', 'ruby', ['[^. *\t]\.\w*\|\h\w*::'])
 
@@ -65,17 +65,17 @@ neocomplete + deopleteでは[D]と表示されます。
 
 Vim8 + neocomplete
 
-![ネオコンで辞書候補](https://github.com/takkii/ruby-dict/blob/main/images/image.gif)
+![ネオコンで辞書候補](https://github.com/takkii/dict/blob/main/images/image.gif)
 
 「入力補完動画」
 
 Vim8 + neocomplete
 
-![ネオコンで辞書候補](https://github.com/takkii/ruby-dict/blob/main/images/movie.gif)
+![ネオコンで辞書候補](https://github.com/takkii/dict/blob/main/images/movie.gif)
 
 neovim + deoplete
 
-![deopleteで辞書候補](https://github.com/takkii/ruby-dict/blob/main/images/movie_deo.gif)
+![deopleteで辞書候補](https://github.com/takkii/dict/blob/main/images/movie_deo.gif)
 
 Emacs + auto-complete
 
@@ -84,19 +84,19 @@ Emacs + auto-complete
 ```lisp
 (require 'auto-complete-config)
 ;; PATH : ruby-dict フォルダ設置場所指定
-(add-to-list 'ac-dictionary-directories "~/ruby-dict/autoload/source/emacs/")
+(add-to-list 'ac-dictionary-directories "~/dict/load/ruby/emacs/")
 (ac-config-default)
 (setq ac-use-menu-map t)
 ```
 
-![auto-completeで入力補完辞書](https://github.com/takkii/ruby-dict/blob/main/images/auto-complete.gif)
+![auto-completeで入力補完辞書](https://github.com/takkii/dict/blob/main/images/auto-complete.gif)
 
 [ company-dict ]
 
 ```lisp
 (require 'company-dict)
 ;; Where to look for dictionary files. Default is ~/.emacs.d/dict
-(setq company-dict-dir (concat user-emacs-directory "dict/ruby-dict/autoload/source/emacs/"))
+(setq company-dict-dir (concat user-emacs-directory "dict/load/ruby/emacs/"))
 ;; Optional: if you want it available everywhere
 (add-to-list 'company-backends 'company-dict)
 
@@ -110,7 +110,7 @@ Emacs + auto-complete
 ```markdown
 mkdir ~/.emacs.d/dict
 cd ~/.emacs.d/dict
-git clone https://github.com/takkii/ruby-dict.git
+git clone https://github.com/takkii/dict.git
 ```
 
 [ install ]
@@ -122,7 +122,7 @@ package-install company-dict
 
 #### notepadpp-rubyより移動、プロジェクトは削除しました。
 
-![NotePad++](https://github.com/takkii/ruby-dict/blob/main/images/result.gif)
+![NotePad++](https://github.com/takkii/dict/blob/main/images/result.gif)
 
 ```markdown
 # Add ruby.xml to the autoCompletion folder.
