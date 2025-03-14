@@ -49,7 +49,7 @@ require 'tanraku'
 
 neovim/ruby_method.txt
 
-> 秀丸、MIFES、Emeditor、NeovimなどWindowsテキストエディタで入力補完辞書として指定できます。
+> 秀丸、EmEditor、NeovimなどWindowsテキストエディタで入力補完辞書として指定できます。
 
 Vimを起動して、インストールまたは更新します。
 
