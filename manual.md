@@ -35,9 +35,7 @@ call deoplete#custom#source(
 
 ```
 
-deopleteの参考サイト
-
-[deoplete.txt](https://github.com/Shougo/deoplete.nvim/blob/master/doc/deoplete.txt)
+### tanrakuは統合されました。
 
 ```markdown
 # zinbeijettプロジェクト内にtanrakuがあります。
