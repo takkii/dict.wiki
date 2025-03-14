@@ -122,4 +122,13 @@ emacs
 package-install company-dict
 ```
 
+#### notepadpp-rubyより移動、プロジェクトは削除しました。
+
+![NotePad++](https://github.com/takkii/ruby-dict/blob/main/images/result.gif)
+
+```markdown
+# Add ruby.xml to the autoCompletion folder.
+C:\Program Files\Notepad++\autoCompletion\ruby.xml
+```
+
 Author Takayuki Kamiyama.
