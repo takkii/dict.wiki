@@ -125,7 +125,7 @@ package-install company-dict
 ![NotePad++](https://github.com/takkii/dict/blob/main/images/result.gif)
 
 ```markdown
-# Add ruby.xml to the autoCompletion folder.
+# ruby.xmlの移動先
 C:\Program Files\Notepad++\autoCompletion\ruby.xml
 
 # dictプロジェクト内notepadppに移動
