@@ -127,6 +127,15 @@ package-install company-dict
 ```markdown
 # Add ruby.xml to the autoCompletion folder.
 C:\Program Files\Notepad++\autoCompletion\ruby.xml
+
+# dictプロジェクト内notepadppに移動
+cd dict/load/ruby/notepadpp
+
+# 管理者権限で実行
+cp ruby.xml "C:/Program Files/Notepad++/autoCompletion"
+
+# sudoコマンドで実行
+sudo cp ruby.xml "C:/Program Files/Notepad++/autoCompletion"
 ```
 
 Author Takayuki Kamiyama.
