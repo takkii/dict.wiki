@@ -1,1 +1,1 @@
-### Welcome to the ruby-dict [wiki](https://github.com/takkii/ruby-dict/wiki/manual)!
+### Welcome to the dict [wiki](https://github.com/takkii/dict/wiki/manual)!
