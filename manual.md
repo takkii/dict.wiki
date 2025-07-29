@@ -10,7 +10,7 @@ vim8 + neocomplete
 
 ```vimL
 
-call dein#add('takkii/ruby-dict')
+call dein#add('takkii/dict')
 
 let g:neocomplete#force_omni_input_patterns.ruby = '[^. *\t]\.\w*\|\h\w*::'
 let g:neocomplete#sources#dictionary#dictionaries = {
@@ -27,7 +27,7 @@ init.vim
 
 ```vimL
 
-call dein#add('takkii/ruby-dict')
+call dein#add('takkii/dict')
 
 setlocal dictionary+=~/.config/nvim/repos/github.com/takkii/dict/load/ruby/standard/ruby_method_deoplete
 call deoplete#custom#source(
@@ -79,11 +79,11 @@ neovim + deoplete
 
 Emacs + auto-complete
 
-> git clone https://github.com/takkii/ruby-dict.git
+> git clone https://github.com/takkii/dict.git
 
 ```lisp
 (require 'auto-complete-config)
-;; PATH : ruby-dict フォルダ設置場所指定
+;; PATH : dict フォルダ設置場所指定
 (add-to-list 'ac-dictionary-directories "~/dict/load/ruby/emacs/")
 (ac-config-default)
 (setq ac-use-menu-map t)
@@ -138,4 +138,10 @@ cp ruby.xml "C:/Program Files/Notepad++/autoCompletion"
 sudo cp ruby.xml "C:/Program Files/Notepad++/autoCompletion"
 ```
 
-Author Takayuki Kamiyama.
+- PHP, Javascriptはプラグイン側で繋いであります。
+
+※ フォルダ構成をみてPATHをつなげば、テキストエディタで補完リストにできます。
+
+- データの加工は各自で行ってください。
+
+> Author Takayuki Kamiyama.
