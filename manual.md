@@ -138,10 +138,10 @@ cp ruby.xml "C:/Program Files/Notepad++/autoCompletion"
 sudo cp ruby.xml "C:/Program Files/Notepad++/autoCompletion"
 ```
 
-- PHP, Javascriptはプラグイン側で繋いであります。
+- PHP, Javascript、elixirはプラグイン側で繋いであります。
 
 ※ フォルダ構成をみてPATHをつなげば、テキストエディタで補完リストにできます。
 
-- データの加工は各自で行ってください。
+- 補完リスト表示するときのデータ加工は各自で行ってください。
 
-> Author Takayuki Kamiyama.
+> 作者 Takayuki Kamiyama
